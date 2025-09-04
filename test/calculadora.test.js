@@ -40,4 +40,9 @@ describe('Testes da Função de Soma', function () {
         const resultadoDaSoma = somarDoisNumeros(80, 0);
         expect(resultadoDaSoma).to.equal(80);
     });
+
+    it('A função deve ser capaz de somar dois números zeros', function () {
+        const resultadoDaSoma = somarDoisNumeros(0, 0);
+        expect(resultadoDaSoma).to.equal(0);
+    });
 });
